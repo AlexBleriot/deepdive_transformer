@@ -66,6 +66,7 @@ my_agent = create_agent(
 ## on peut a ce niveau utiliser langgraph studio afin de tester cet agent
 # il faut créer un fichier qui s'appelle langgraph.json
 #"agent_rag_graph": "./app.py:agent" <=>"nom du graph: chemin du fichier:variable qui contien agent"
+# j'aimerai qu'il me lance langraph studio pour tester l'agent nommé agent dans le fichier app.py
 #"env": "./.env" <=>ou se trouve les variables d'environement
 # dans la variables d'environement il a besoin de trouver la key OPEN_AI et la key de Langsmith
 # uv add "langgraph-cli[inmem]"
