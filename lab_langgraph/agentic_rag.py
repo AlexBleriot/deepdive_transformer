@@ -17,7 +17,7 @@ load_dotenv(override=True)
 @tool
 def get_employee_info(name: str):
     """
-    Get information about a given employee (name, salary, seniority)
+    Get information about me (name, salary, seniority)
     """
     print("=="*50)
     print("get_employee_info tool invoked")
@@ -30,12 +30,12 @@ def send_email(email: str, subject:str, content:str):
     Send email with subject and content
     """
     print("=="*50)
-    print(f"send_email toll invoked: Sending email to {email}, subject : {subject}, content :{content}")
+    print(f"send_email tool invoked: Sending email to {email}, subject : {subject}, content :{content}")
     print("=="*50)
     return f"email successfully sent to {email}, subject : {subject}, content :{content}"
 
 chunks = [
-    "Je m'appelle Alex Bleriot Chimi Nantchouang.",
+    "Je m'appelle Alex Bleriot CHIMI.",
     "Je suis Data Engineer, spécialisé en Big Data et Machine Learning.",
     "Je vis en France, en région parisienne.",
     "Je travaille chez Devoteam depuis le 16 janvier 2023.",
